@@ -11,7 +11,7 @@ The paper uses a finite local balance to bound the number of separated points in
 Let $K$ be a convex body in $\mathbb{R}^3$ with volume $V(K)$ and surface area $S(K)$. Let $N_K(t)$ be the maximum number of points in $tK$ with pairwise distances at least one. For $t \ge 1$,
 
 $$
-N_K(t) \le \sqrt{2}\,V(K)t^3 + \frac{S(K)}{\sqrt{3}}\,t^2 + O_K\!\left(t^{5/3}\right).
+N_K(t) \le \sqrt{2}V(K)t^3 + \frac{S(K)}{\sqrt{3}}t^2 + O_K\left(t^{5/3}\right).
 $$
 
 The implied constant can be chosen uniformly for bodies lying between two concentric balls of fixed positive radii. For a fixed convex polytope, the remainder improves to $O_K(t)$. The regular tetrahedron in Example 1.3 shows that the surface coefficient and the order of the polytope remainder are sharp.
@@ -23,7 +23,7 @@ The implied constant can be chosen uniformly for bodies lying between two concen
 Suppose a ball in $\mathbb{R}^3$ contains $N \ge 2$ congruent balls of positive radius with pairwise disjoint interiors. Each small ball must lie entirely inside the container. The fraction $\delta$ of the container's volume occupied by their union satisfies
 
 $$
-\delta < \frac{\pi}{\sqrt{18}}\,\frac{1}{1+\frac{1}{500N^{1/3}}} < \frac{\pi}{\sqrt{18}}.
+\delta < \frac{\pi}{\sqrt{18}}\frac{1}{1+\frac{1}{500N^{1/3}}} < \frac{\pi}{\sqrt{18}}.
 $$
 
 [StrongKepler.lean](StrongKepler.lean) proves the closed-ball statement (`Oler.theorem12`), the open-ball version (`Oler.theorem12_open`), and the strict density bound (`Oler.euclidean_strong_kepler`).
