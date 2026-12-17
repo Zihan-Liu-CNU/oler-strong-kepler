@@ -1,0 +1,39 @@
+name: Unpack Lean project
+on: workflow_dispatch
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Check archive, extract missing files and commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          expected=48a6e0a712280fd60cf71feb4e46229500be8d9b48e6837bf41680d81ee7e84a
+          archive=''
+          for file in ./*; do
+            [[ -f "$file" && ! -L "$file" ]] || continue
+            if [[ $(sha256sum < "$file" | cut -d' ' -f1) == "$expected" ]]; then
+              archive="$file"
+              break
+            fi
+          done
+          if [[ -z "$archive" ]]; then
+            echo "::error::The original 17 MB archive was not found in the repository root. Check the file and its SHA-256."
+            exit 1
+          fi
+          tar -xJf "$archive" --strip-components=1 --skip-old-files
+          sha256sum --quiet -c certificates.sha256
+          git add -- .
+          if git diff --cached --quiet; then
+            echo "No new files to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --quiet -m "Unpack the paper and Lean 4 project"
+          git push origin HEAD:main
