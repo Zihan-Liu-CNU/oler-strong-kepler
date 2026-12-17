@@ -1,0 +1,86 @@
+cff-version: 1.2.0
+title: "The Kepler Conjecture in Lean 4"
+message: "If you use or cite this formalization of the Kepler Conjecture in Lean 4, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: "Zhang"
+    given-names: "Zhuo"
+    email: "mycinbrin@gmail.com"
+repository-code: "https://github.com/lispc/kepler-lean4"
+url: "https://github.com/lispc/kepler-lean4"
+abstract: >-
+  An end-to-end, unconditional formal proof of the Kepler Conjecture in Lean 4 + Mathlib
+  (v4.37.0), verified in a single Lean 4 kernel strictly under the Standard Three axioms
+  (propext, Classical.choice, Quot.sound) with zero sorryAx, zero native_decide, and zero
+  cross-prover axioms, covering the Flyspeck counting statement, SAIR Sphere-Packing-Lean,
+  and lean-eval benchmarks.
+keywords:
+  - kepler-conjecture
+  - sphere-packing
+  - lean4
+  - mathlib
+  - formal-verification
+  - flyspeck
+  - theorem-proving
+license: MIT
+version: "2.0.0"
+date-released: "2026-12-16"
+references:
+  - type: book
+    authors:
+      - family-names: "Hales"
+        given-names: "Thomas C."
+    title: "Dense Sphere Packings: A Blueprint for Formal Proofs"
+    publisher:
+      name: "Cambridge University Press"
+    year: 2012
+  - type: article
+    authors:
+      - family-names: "Hales"
+        given-names: "Thomas"
+      - family-names: "Adams"
+        given-names: "Mark"
+      - family-names: "Bauer"
+        given-names: "Gertrud"
+      - family-names: "Dang"
+        given-names: "Tat Dat"
+      - family-names: "Harrison"
+        given-names: "John"
+      - family-names: "Hoang"
+        given-names: "Le Truong"
+      - family-names: "Kaliszyk"
+        given-names: "Cezary"
+      - family-names: "Magron"
+        given-names: "Victor"
+      - family-names: "McLaughlin"
+        given-names: "Sean"
+      - family-names: "Nguyen"
+        given-names: "Tat Thang"
+      - family-names: "Nguyen"
+        given-names: "Quang Truong"
+      - family-names: "Nipkow"
+        given-names: "Tobias"
+      - family-names: "Obua"
+        given-names: "Steven"
+      - family-names: "Pleso"
+        given-names: "Joseph"
+      - family-names: "Rute"
+        given-names: "Jason"
+      - family-names: "Solovyev"
+        given-names: "Alexey"
+      - family-names: "Ta"
+        given-names: "Thi Hoai An"
+      - family-names: "Tran"
+        given-names: "Nam Trung"
+      - family-names: "Trieu"
+        given-names: "Thi Diep"
+      - family-names: "Urban"
+        given-names: "Josef"
+      - family-names: "Vu"
+        given-names: "Ky"
+      - family-names: "Zumkeller"
+        given-names: "Roland"
+    title: "A Formal Proof of the Kepler Conjecture"
+    journal: "Forum of Mathematics, Pi"
+    volume: 5
+    year: 2017

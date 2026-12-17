@@ -1,0 +1,4 @@
+# Keep the certificate sources byte-identical on every checkout.
+*.lean text eol=lf
+certificates.sha256 text eol=lf
+*.pdf binary
